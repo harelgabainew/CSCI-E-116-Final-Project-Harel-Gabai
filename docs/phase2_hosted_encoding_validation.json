@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "files": 6426,
+  "history_rows": 3483447,
+  "source_bytes": 226749904,
+  "hosted_bytes": 171014752,
+  "saved_bytes": 55735152,
+  "all_decoded_values_equal": true,
+  "rounding": false,
+  "model_refits": 0,
+  "encoding": "Only history records change from objects to [month, score] arrays; all fields and numeric values are preserved.",
+  "encoded_file_hash_digest": "533c5404cd975df0781f4ec4919635959e376ad0fc11d00c37e8d265bd1505b9"
+}

@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-09T17:07:49.606703+00:00",
+  "git_commit": "1b248c57556c1e3f51ae4373e931e43fb871aa93",
+  "config_sha256": "70b147bba2ae5f8e0ab7bbf343e957853a70e72575e31fbe0d5c98fce4bc5dc1",
+  "eligibility_sha256": "5fe7c3232ee61d85e71a1c37ecb70ce1c2b9ebb31a4e4806c88f63e560926873",
+  "source_sha256": "dee0e8add0bb215b7ca36279b65a353771aa506d68ca28dafb51cba533b20bf5",
+  "code_hashes": {
+    "src/macrosignal/backtest.py": "e7d9fc9ffbf601efa5e10b049432618a81b5b489a4530e78086b1b0fa75331b3",
+    "src/macrosignal/common.py": "1fb373a17f7e1286764cd84b094c6d565253770bc67cca8054c7e6b763feac25",
+    "src/macrosignal/data.py": "8f0553db06f59af484a6e81dbdc00d741787f536c6780115118da84945687186",
+    "src/macrosignal/evaluate.py": "49b612ed653359eb8dbef227bb19ba1ce2104d37ee42112438ca470824bd273b",
+    "src/macrosignal/factors.py": "cce9981c71e72eedb8efd9787f78201da7f0ee06e6f80fd628b13dfc9abf5474",
+    "src/macrosignal/models.py": "71739d3de2d4da381bb41d32fab85cbd7ff68b6fd85587e21d4befe998e63939",
+    "src/macrosignal/transforms.py": "d483ad6c775d26006cdb1ef039884c47e66713ee393ffc512da0385a1e45688e",
+    "src/macrosignal/__init__.py": "1bd39be55a23fa66bb26e54fdaf4ebcd8d2b2d173b165f79a45556734c7c2b8f",
+    "scripts/audit.py": "c0ada103629d4c0a8a320bbefae71781a4da307c77161b4ac97332499126f715",
+    "scripts/backtest.py": "d5d7d1a8c7b8119f1ceac1096f6f064005945d059c109f97a25d041d795f9409",
+    "scripts/download.py": "97dc5ec85cdf284c5a0b8213636906163bd81758db7f818d9e6a0c802643dcde",
+    "scripts/evaluate.py": "7da2e08e1896d1b244c6c20617a8524e96b60e5fef349f0098881d1254d6d676",
+    "scripts/freeze.py": "6009ae35809a6c302826d5b8050077744b9f252b8b578f1be141626f1dfd6610",
+    "scripts/pilot.py": "f36a712c863280f8b9b56b9989cff1232337612113e2b1052f20583e5d26801c",
+    "scripts/pin_acquired.py": "8d0fc79d7812fa2c1293a41b9c243ae8abcf885c79fe463a41309b8c674b4d0d",
+    "scripts/prepare.py": "8a38fb2a7c528aa946973f621a8cd062ea20fd80f0f3ca4a2dab5b4b0224aa25",
+    "tests/test_environment.py": "1cc5dcc43034c08eb253bcb9cbb12ee6acca0576623044216405875595c968cd",
+    "tests/test_evaluation.py": "ece542df75e0779cd85fcb122696ef4e47d9bf4a83ab4f59c4dc317325f7bfa7",
+    "tests/test_leakage.py": "223444546540f312cd3eceb10e7499b03628729f0f1d4d8ea1102ff0fba15021",
+    "tests/test_transforms.py": "7bbe6980cf391c0366ed7e37b3e08c5e7999c7df44f2166a4b3e3be0e49f699f"
+  },
+  "test_outcomes_inspected": false,
+  "decision": "No test-driven tuning; fixed global1/joint8 and matured-error intervals included after runtime validation."
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "development-final",
+  "forecast_hash_before_and_after": "47acda1a458d20b1a93648c055e67718c3961c832b32101c9cd52bf53625c571",
+  "n_scored": 11232,
+  "n_latest": 0,
+  "invalid_origins": 0,
+  "impossible_endpoints": 0,
+  "interval_calibration_source": null,
+  "quantile_method": "linear",
+  "metrics_sha256": "cc94466f9962b8d9babe1143c0d3e42d344a4c8edcfb6c45a1b7ee3bc0082ac7"
+}

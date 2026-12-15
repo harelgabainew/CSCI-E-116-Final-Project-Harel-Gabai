@@ -1,0 +1,19 @@
+.app-main section.economy{display:grid;grid-template-columns:1.55fr 1fr;gap:4%;align-items:center}
+.app-main .economy h2{font-size:clamp(28px,2.55vw,42px);line-height:1.13;text-wrap:balance}
+.app-main .economy p{line-height:1.5;color:#d9e8ea;margin:0 0 14px}
+.app-main .economy .scope{font-size:13px;color:#bcdbdf;border-left:2px solid #6ec9c1;padding-left:12px}
+.economy figure{margin:0;padding:22px 26px;background:#0e2835;border:1px solid #305060;border-radius:7px;font-size:13px;color:#bcd4dc;font-variant-numeric:tabular-nums}
+.economy figcaption{font-size:20px;color:#fff;font-weight:650;margin-bottom:6px}
+.app-main .economy figure p{font-size:12px;color:#bcd4dc;margin:16px 0 8px}
+.guide-row{display:grid;grid-template-columns:auto max-content;align-items:center;gap:5px;color:white;margin-bottom:12px}
+.guide-row b{font-size:16px}
+.guide-row div{grid-column:span 2;background:#294451;height:6px;border-radius:2px}
+.guide-row i{display:block;background:#69d2c4;height:100%;border-radius:2px}
+.guide-row+.guide-row i{background:#ffb38b}
+.economy small{display:block;line-height:1.4;font-size:12px}
+.guide-actions,.guide-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 20px}
+.guide-links{justify-content:space-between;margin-top:5px}
+.guide-actions button:not(.primary),.guide-links button{border:none;background:none;min-height:40px;padding:6px 0;text-align:left;font-size:14px;font-weight:600;color:#126575}
+.guide-actions button:not(.primary){color:#a0e6df}
+.guide-actions button:hover,.guide-links button:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:980px){.app-main section.economy{grid-template-columns:1fr;gap:16px}.app-main .economy p{max-width:none}.economy figure{padding:18px}.app-main section.economy h2{font-size:28px}.guide-links{gap:0}.guide-links button{font-size:13px}}

@@ -1,0 +1,11 @@
+{
+  "run_id": "macrosignal-202611-v1",
+  "forecast_hash_before_and_after": "ed729b1ca06807421380db128ce3f58c552e395ce75de6381f4392a65df44faa",
+  "n_scored": 34476,
+  "n_latest": 156,
+  "invalid_origins": 0,
+  "impossible_endpoints": 0,
+  "interval_calibration_source": "development-final",
+  "quantile_method": "linear",
+  "metrics_sha256": "d0980ef0bd951d84d8e9ee4dbb06ccfa76603ff27a4f2867493967b56e33a519"
+}

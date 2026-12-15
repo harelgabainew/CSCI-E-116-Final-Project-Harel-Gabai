@@ -1,0 +1,44 @@
+{
+  "run_id": "development-final",
+  "timestamp": "2026-12-09T17:07:04.137418+00:00",
+  "git_commit": "5655041e090c5bacfb0764c0d10deeac9313725e",
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1"
+  },
+  "source_manifest_sha256": "dee0e8add0bb215b7ca36279b65a353771aa506d68ca28dafb51cba533b20bf5",
+  "config_sha256": "70b147bba2ae5f8e0ab7bbf343e957853a70e72575e31fbe0d5c98fce4bc5dc1",
+  "eligibility_sha256": "5fe7c3232ee61d85e71a1c37ecb70ce1c2b9ebb31a4e4806c88f63e560926873",
+  "forecasts_sha256": "47acda1a458d20b1a93648c055e67718c3961c832b32101c9cd52bf53625c571",
+  "split": "development",
+  "scope": "3 targets x 4 horizons; 10 core models plus recorded context models",
+  "counts": {
+    "development": 11232
+  },
+  "invalid": 0,
+  "elapsed_seconds": 13.045649300001969,
+  "targets": {
+    "INDPRO": {
+      "name": "Industrial production",
+      "unit": "% log points",
+      "level_unit": "Index, 2022=100"
+    },
+    "CPIAUCSL": {
+      "name": "Consumer prices",
+      "unit": "% log points",
+      "level_unit": "Index, 1982-84=100"
+    },
+    "UNRATE": {
+      "name": "Unemployment",
+      "unit": "percentage points",
+      "level_unit": "%"
+    }
+  },
+  "vintage": "2026-11",
+  "factor_fit_note": "Parameters keyed by target/cutoff/group. Forecast rows reference exact fit_ids; reused across horizons only at identical cutoff.",
+  "sign_rule": "Largest absolute eigenvector weight positive; lexicographic series-ID tie break.",
+  "data_policy": "revised-data pseudo-out-of-sample; publication lags not modeled"
+}

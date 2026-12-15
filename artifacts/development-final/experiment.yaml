@@ -1,0 +1,27 @@
+seed: 116
+panel_start: '1980-01'
+screen_end: '1998-12'
+development_start: '2000-01'
+development_end: '2005-12'
+test_start: '2007-01'
+targets: [INDPRO, CPIAUCSL, UNRATE]
+horizons: [1, 3, 6, 12]
+lags: 6
+global_components: 3
+min_train: 180
+screen_coverage: 0.90
+origin_group_coverage: 0.80
+models: [ar, global3, domain_1, domain_2, domain_3, domain_4, domain_5, domain_6, domain_7, domain_8, zero, global1, joint8]
+interval_min_calibration: 60
+interval_quantiles: [0.10, 0.90]
+interval_quantile_method: linear
+periods:
+  2007-2009: ['2007-01', '2009-12']
+  2010-2019: ['2010-01', '2019-12']
+  2020-2021: ['2020-01', '2021-12']
+  2022-onward: ['2022-01', '2099-12']
+aliases:
+  INDPRO: []
+  CPIAUCSL: []
+  UNRATE: []
+data_policy: revised-data pseudo-out-of-sample; publication lags not modeled

@@ -1,0 +1,26 @@
+{
+  "vintage": "2026-11",
+  "source_page": "https://www.stlouisfed.org/research/economists/mccracken/fred-databases",
+  "metadata_version": "FRED-MD_updated_appendix.csv from official appendix0324.zip",
+  "files": [
+    {
+      "file": "fred_md_2026-11.csv",
+      "url": "https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/monthly/2026-11-md.csv?download=1",
+      "bytes": 671600,
+      "sha256": "78456359a2be3cf62ccfeb3a9283063fd0865c415a4d8f1b71ab7d70d617f947",
+      "download_utc": "2026-12-09T16:58:40.091618+00:00"
+    },
+    {
+      "file": "official_appendix.zip",
+      "url": "https://www.stlouisfed.org/-/media/project/frbstl/stlouisfed/research/fred-md/fred-md_appendix0324.zip",
+      "bytes": 247991,
+      "sha256": "b51fd612fea7d067ab564b9e7e11ab0c654ecbccad042793dfbe4c2c9df2aa77",
+      "download_utc": "2026-12-09T16:58:36.492395+00:00"
+    }
+  ],
+  "failed_attempts": [
+    "Index requests timed out at 60s; direct curl CSV and ZIP timed out at 25s.",
+    "Legacy files/research links redirected to HTML; legacy S3 paths returned 403.",
+    "Successful retry: default requests headers, query on CSV, no query on ZIP; original bytes preserved."
+  ]
+}

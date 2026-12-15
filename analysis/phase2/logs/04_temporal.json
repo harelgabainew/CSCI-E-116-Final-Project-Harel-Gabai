@@ -1,0 +1,338 @@
+{
+  "saved_rolling_rows_verified": 29016,
+  "max_rolling_skill_difference": 2.3092638912203256e-12,
+  "rolling_calendar_months": [
+    36,
+    39
+  ],
+  "rmse_domain_sign_changes_vs_ar": 89,
+  "rmse_domain_positive_all_periods_vs_ar": 1,
+  "rmse_domain_sign_changes_vs_both": 73,
+  "rmse_domain_positive_all_periods_vs_both": 0,
+  "global3_unrate_h12_periods": [
+    {
+      "period": "2007-2009",
+      "n": 36,
+      "skill_pct": 10.0132639428777
+    },
+    {
+      "period": "2010-2019",
+      "n": 120,
+      "skill_pct": -0.700103850592027
+    },
+    {
+      "period": "2020-2021",
+      "n": 24,
+      "skill_pct": 15.594398491702
+    },
+    {
+      "period": "2022-onward",
+      "n": 41,
+      "skill_pct": -26.1064609427606
+    }
+  ],
+  "largest_concentrations": [
+    {
+      "target": "UNRATE",
+      "horizon": 1,
+      "model_id": "zero",
+      "n": 221,
+      "top_origin": "2020-03",
+      "top_endpoint": "2020-04",
+      "top_error": 10.4,
+      "top_1_sse_pct": 84.63223787167448,
+      "top_3_sse_pct": 90.95461658841937,
+      "top_5_sse_pct": 93.59154929577463,
+      "top_5_origins": "2020-03;2020-05;2020-07;2020-04;2020-02"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 1,
+      "model_id": "domain_2",
+      "n": 221,
+      "top_origin": "2020-04",
+      "top_endpoint": "2020-05",
+      "top_error": -15.578727568176067,
+      "top_1_sse_pct": 62.37837793814355,
+      "top_3_sse_pct": 93.27773885636854,
+      "top_5_sse_pct": 96.22858967100764,
+      "top_5_origins": "2020-04;2020-03;2020-09;2020-05;2020-08"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "domain_2",
+      "n": 221,
+      "top_origin": "2020-04",
+      "top_endpoint": "2021-04",
+      "top_error": -32.3355252773141,
+      "top_1_sse_pct": 58.869188425414436,
+      "top_3_sse_pct": 71.74644515777824,
+      "top_5_sse_pct": 78.27452791433716,
+      "top_5_origins": "2020-04;2019-04;2019-05;2020-05;2019-06"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 6,
+      "model_id": "domain_2",
+      "n": 221,
+      "top_origin": "2020-04",
+      "top_endpoint": "2020-10",
+      "top_error": -25.329330607401914,
+      "top_1_sse_pct": 57.50327581173387,
+      "top_3_sse_pct": 77.24605032677489,
+      "top_5_sse_pct": 86.6285216239824,
+      "top_5_origins": "2020-04;2019-10;2019-11;2019-12;2020-05"
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 1,
+      "model_id": "zero",
+      "n": 221,
+      "top_origin": "2020-03",
+      "top_endpoint": "2020-04",
+      "top_error": -14.192763961068632,
+      "top_1_sse_pct": 50.80075090817009,
+      "top_3_sse_pct": 66.14945714237403,
+      "top_5_sse_pct": 73.56652716339012,
+      "top_5_origins": "2020-03;2020-05;2008-08;2020-02;2020-06"
+    }
+  ],
+  "sensitivity_counts": [
+    {
+      "scenario": "omit_2020_04_origin",
+      "metric": "mae",
+      "ar_positive": 36,
+      "both_positive": 21,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_2020_04_origin",
+      "metric": "rmse",
+      "ar_positive": 55,
+      "both_positive": 17,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_2020_2021_origins",
+      "metric": "mae",
+      "ar_positive": 18,
+      "both_positive": 18,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_2020_2021_origins",
+      "metric": "rmse",
+      "ar_positive": 33,
+      "both_positive": 30,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_AR_top_1",
+      "metric": "mae",
+      "ar_positive": 34,
+      "both_positive": 17,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_AR_top_1",
+      "metric": "rmse",
+      "ar_positive": 52,
+      "both_positive": 11,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_AR_top_3",
+      "metric": "mae",
+      "ar_positive": 31,
+      "both_positive": 19,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_AR_top_3",
+      "metric": "rmse",
+      "ar_positive": 48,
+      "both_positive": 20,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_AR_top_5",
+      "metric": "mae",
+      "ar_positive": 22,
+      "both_positive": 17,
+      "comparisons": 96
+    },
+    {
+      "scenario": "omit_AR_top_5",
+      "metric": "rmse",
+      "ar_positive": 39,
+      "both_positive": 19,
+      "comparisons": 96
+    }
+  ],
+  "rolling_maturity_examples": [
+    {
+      "asof": "2009-12",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "insufficient matured test windows",
+      "retrospective_origin_window_skill_pct": 10.013263942877703
+    },
+    {
+      "asof": "2010-12",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "available",
+      "retrospective_origin_window_skill_pct": 0.22110952135021567,
+      "window_start": "2007-01",
+      "window_end": "2009-12",
+      "latest_endpoint": "2010-12",
+      "available_skill_pct": 10.013263942877703
+    },
+    {
+      "asof": "2020-04",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "available",
+      "retrospective_origin_window_skill_pct": 0.861554161817979,
+      "window_start": "2016-05",
+      "window_end": "2019-04",
+      "latest_endpoint": "2020-04",
+      "available_skill_pct": 2.85579674974209
+    },
+    {
+      "asof": "2021-04",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "available",
+      "retrospective_origin_window_skill_pct": 12.11058220643223,
+      "window_start": "2017-05",
+      "window_end": "2020-04",
+      "latest_endpoint": "2021-04",
+      "available_skill_pct": 0.861554161817979
+    },
+    {
+      "asof": "2023-01",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "available",
+      "retrospective_origin_window_skill_pct": 15.554451391832169,
+      "window_start": "2019-02",
+      "window_end": "2022-01",
+      "latest_endpoint": "2023-01",
+      "available_skill_pct": 11.699980840468704
+    },
+    {
+      "asof": "2025-08",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "available",
+      "retrospective_origin_window_skill_pct": -30.265860654686083,
+      "window_start": "2021-09",
+      "window_end": "2024-08",
+      "latest_endpoint": "2025-08",
+      "available_skill_pct": -24.67349933774421
+    },
+    {
+      "asof": "2026-09",
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "global3",
+      "status": "available",
+      "retrospective_origin_window_skill_pct": null,
+      "window_start": "2022-06",
+      "window_end": "2025-08",
+      "latest_endpoint": "2026-08",
+      "available_skill_pct": -30.265860654686083
+    }
+  ],
+  "episodes": [
+    {
+      "episode": "production_recovery_failure",
+      "target": "INDPRO",
+      "horizon": 12,
+      "origin": "2020-04",
+      "endpoint": "2021-04",
+      "cutoff": "2019-04",
+      "model_id": "domain_8",
+      "y_origin": 83.6378,
+      "predicted_change": -21.943235418694808,
+      "realized_change": 15.31793553524654,
+      "error": 37.261170953941345,
+      "interval_low": -27.469709351647424,
+      "interval_high": -19.981492734510354,
+      "calibration_n": 220,
+      "unit": "% log points",
+      "selected_model": "domain_8",
+      "selected_model_abs_error_advantage": -21.943235418694805,
+      "selection": "specified recorded failure, selected after full-test inspection"
+    },
+    {
+      "episode": "labor_metric_failure",
+      "target": "UNRATE",
+      "horizon": 12,
+      "origin": "2020-04",
+      "endpoint": "2021-04",
+      "cutoff": "2019-04",
+      "model_id": "domain_2",
+      "y_origin": 14.8,
+      "predicted_change": 23.635525277314095,
+      "realized_change": -8.700000000000001,
+      "error": -32.3355252773141,
+      "interval_low": 22.750550365867998,
+      "interval_high": 24.78690118321698,
+      "calibration_n": 220,
+      "unit": "percentage points",
+      "selected_model": "domain_2",
+      "selected_model_abs_error_advantage": -23.635525277314095,
+      "selection": "specified recorded failure, selected after full-test inspection"
+    },
+    {
+      "episode": "price_short_horizon_relative_gain",
+      "target": "CPIAUCSL",
+      "horizon": 1,
+      "origin": "2008-10",
+      "endpoint": "2008-11",
+      "cutoff": "2008-09",
+      "model_id": "domain_8",
+      "y_origin": 216.995,
+      "predicted_change": -0.41076476946603,
+      "realized_change": -1.7864094092817806,
+      "error": -1.3756446398157505,
+      "interval_low": -0.7616200068383387,
+      "interval_high": -0.11625879393180127,
+      "calibration_n": 93,
+      "unit": "% log points",
+      "selected_model": "domain_8",
+      "selected_model_abs_error_advantage": 0.15001724718214748,
+      "selection": "largest absolute-error reduction versus better individual baseline for fixed target/horizon/model within 2007-2009; retrospective"
+    },
+    {
+      "episode": "price_long_horizon_relative_gain",
+      "target": "CPIAUCSL",
+      "horizon": 12,
+      "origin": "2022-02",
+      "endpoint": "2023-02",
+      "cutoff": "2021-02",
+      "model_id": "domain_3",
+      "y_origin": 284.5,
+      "predicted_change": 5.179466194417629,
+      "realized_change": 5.787091136902901,
+      "error": 0.6076249424852715,
+      "interval_low": 3.0848267123182187,
+      "interval_high": 7.192789048984049,
+      "calibration_n": 242,
+      "unit": "% log points",
+      "selected_model": "domain_3",
+      "selected_model_abs_error_advantage": 0.16485769021429242,
+      "selection": "largest absolute-error reduction versus better individual baseline for fixed target/horizon/model within 2022-onward; retrospective"
+    }
+  ],
+  "note": "All exclusions are post-hoc influence diagnostics on common origin sets. Full-test scores, the model specification and frozen forecasts remain unchanged."
+}

@@ -1,0 +1,11 @@
+scenario,metric,ar_positive,both_positive,comparisons
+omit_2020_04_origin,mae,36,21,96
+omit_2020_04_origin,rmse,55,17,96
+omit_2020_2021_origins,mae,18,18,96
+omit_2020_2021_origins,rmse,33,30,96
+omit_AR_top_1,mae,34,17,96
+omit_AR_top_1,rmse,52,11,96
+omit_AR_top_3,mae,31,19,96
+omit_AR_top_3,rmse,48,20,96
+omit_AR_top_5,mae,22,17,96
+omit_AR_top_5,rmse,39,19,96

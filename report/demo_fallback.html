@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacroSignal · Two investigations</title>
+<style>
+body{background:#f5f6f2;color:#123242;font:18px/1.5 system-ui;margin:auto;padding:3vw;max-width:840px}
+h1,h2,h3{line-height:1.15} h2{margin-top:2em} h3,p{margin:.55em 0}
+small,footer{color:#465f6b} summary{cursor:pointer;font-weight:700;color:#04615d}
+details,section{padding:1rem;background:white;border-left:4px solid #147973;margin:1rem 0}
+section svg{width:100%;max-width:610px}footer{font-size:.85em}summary:focus-visible{outline:3px solid #956111}
+</style></head><body><main>
+<small>MACROSIGNAL · SLIDE 8 · OFFLINE EVIDENCE</small>
+<h1>What changes our assessment of a forecast?</h1>
+<h2>1. Replay April 2020</h2>
+<p>Unemployment is 14.8%. For April 2021 the labor factor predicts
+<strong>38.4355%</strong>, AR predicts 28.4976%
+and zero change predicts 14.8000%.</p>
+<details><summary>Reveal the outcome</summary>
+<p>Unemployment fell to <strong>6.1%</strong>.
+The labor forecast missed by 32.3355 percentage points.
+This single forecast contributes 58.87% of the model’s full-test squared error.</p>
+<p>RMSE skill against zero change is -40.01%. Retrospectively omitting April
+gives +6.20%. The main comparison keeps all 221 dates.</p></details>
+<h2>2. Change only the benchmark</h2>
+<p>Global3 · unemployment · 12 months · 24 origins in 2020–2021.
+Positive skill means lower RMSE. Both baselines uses the lower of the two aggregate losses.</p>
+<section>
+<h3>Global3 against AR</h3>
+<svg viewBox="0 0 650 64" role="img" aria-label="RMSE skill +15.59%">
+<line x1="292" y1="3" x2="292" y2="62" stroke="#617884"/>
+<rect x="292.000" y="15" width="35.867" height="32" fill="#036861"/>
+<text x="640" y="43" text-anchor="end" font-size="31" font-weight="700" fill="#036861">+15.59%</text>
+</svg>
+<p>RMSE in percentage points · model 5.4766 · baseline 6.4884</p>
+</section>
+<section>
+<h3>Global3 against both baselines</h3>
+<svg viewBox="0 0 650 64" role="img" aria-label="RMSE skill -60.45%">
+<line x1="292" y1="3" x2="292" y2="62" stroke="#617884"/>
+<rect x="152.958" y="15" width="139.042" height="32" fill="#9e391b"/>
+<text x="640" y="43" text-anchor="end" font-size="31" font-weight="700" fill="#9e391b">-60.45%</text>
+</svg>
+<p>RMSE in percentage points · model 5.4766 · baseline 3.4132</p>
+</section>
+<p>Zero change sets the stronger benchmark. The predictions and dates are identical.</p>
+<details><summary>Additional Signal Network comparison</summary>
+<section>
+<h3>Labor factor against both baselines</h3>
+<svg viewBox="0 0 650 64" role="img" aria-label="RMSE skill -106.40%">
+<line x1="292" y1="3" x2="292" y2="62" stroke="#617884"/>
+<rect x="47.287" y="15" width="244.713" height="32" fill="#9e391b"/>
+<text x="640" y="43" text-anchor="end" font-size="31" font-weight="700" fill="#9e391b">-106.40%</text>
+</svg>
+<p>RMSE in percentage points · model 7.0448 · baseline 3.4132</p>
+</section>
+</details>
+<footer>November 2026 FRED-MD · Revised-data evaluation · Report tables 8–10.
+Skill = 100 × (1 − model RMSE / baseline RMSE).</footer>
+</main></body></html>

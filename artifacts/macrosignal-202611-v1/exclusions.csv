@@ -1,0 +1,121 @@
+origin,stage,reason
+2024-10,origin eligibility,CPIAUCSL/h12: missing outcome
+2024-10,origin eligibility,UNRATE/h12: missing outcome
+2025-04,origin eligibility,CPIAUCSL/h6: missing outcome
+2025-04,origin eligibility,UNRATE/h6: missing outcome
+2025-07,origin eligibility,CPIAUCSL/h3: missing outcome
+2025-07,origin eligibility,UNRATE/h3: missing outcome
+2025-09,origin eligibility,CPIAUCSL/h1: missing outcome
+2025-09,origin eligibility,UNRATE/h1: missing outcome
+2025-10,origin eligibility,INDPRO: group 2 coverage 0.677
+2025-10,origin eligibility,INDPRO: group 7 coverage 0.500
+2025-10,origin eligibility,CPIAUCSL: missing history
+2025-10,origin eligibility,CPIAUCSL: group 2 coverage 0.677
+2025-10,origin eligibility,CPIAUCSL: group 7 coverage 0.526
+2025-10,origin eligibility,UNRATE: missing history
+2025-10,origin eligibility,UNRATE: group 2 coverage 0.700
+2025-10,origin eligibility,UNRATE: group 7 coverage 0.500
+2025-10,origin eligibility,CPIAUCSL/h1: missing outcome
+2025-10,origin eligibility,CPIAUCSL/h3: missing outcome
+2025-10,origin eligibility,CPIAUCSL/h6: missing outcome
+2025-10,origin eligibility,CPIAUCSL/h12: missing outcome
+2025-10,origin eligibility,UNRATE/h1: missing outcome
+2025-10,origin eligibility,UNRATE/h3: missing outcome
+2025-10,origin eligibility,UNRATE/h6: missing outcome
+2025-10,origin eligibility,UNRATE/h12: missing outcome
+2025-11,origin eligibility,INDPRO: group 2 coverage 0.677
+2025-11,origin eligibility,INDPRO: group 7 coverage 0.500
+2025-11,origin eligibility,CPIAUCSL: missing history
+2025-11,origin eligibility,CPIAUCSL: group 2 coverage 0.677
+2025-11,origin eligibility,CPIAUCSL: group 7 coverage 0.526
+2025-11,origin eligibility,UNRATE: missing history
+2025-11,origin eligibility,UNRATE: group 2 coverage 0.700
+2025-11,origin eligibility,UNRATE: group 7 coverage 0.500
+2025-11,origin eligibility,INDPRO/h12: missing outcome
+2025-11,origin eligibility,CPIAUCSL/h12: missing outcome
+2025-11,origin eligibility,UNRATE/h12: missing outcome
+2025-12,origin eligibility,INDPRO: group 7 coverage 0.500
+2025-12,origin eligibility,CPIAUCSL: missing history
+2025-12,origin eligibility,CPIAUCSL: group 7 coverage 0.526
+2025-12,origin eligibility,UNRATE: missing history
+2025-12,origin eligibility,UNRATE: group 7 coverage 0.500
+2025-12,origin eligibility,INDPRO/h12: missing outcome
+2025-12,origin eligibility,CPIAUCSL/h12: missing outcome
+2025-12,origin eligibility,UNRATE/h12: missing outcome
+2026-01,origin eligibility,CPIAUCSL: missing history
+2026-01,origin eligibility,UNRATE: missing history
+2026-01,origin eligibility,INDPRO/h12: missing outcome
+2026-01,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-01,origin eligibility,UNRATE/h12: missing outcome
+2026-02,origin eligibility,CPIAUCSL: missing history
+2026-02,origin eligibility,UNRATE: missing history
+2026-02,origin eligibility,INDPRO/h12: missing outcome
+2026-02,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-02,origin eligibility,UNRATE/h12: missing outcome
+2026-03,origin eligibility,CPIAUCSL: missing history
+2026-03,origin eligibility,UNRATE: missing history
+2026-03,origin eligibility,INDPRO/h12: missing outcome
+2026-03,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-03,origin eligibility,UNRATE/h12: missing outcome
+2026-04,origin eligibility,CPIAUCSL: missing history
+2026-04,origin eligibility,UNRATE: missing history
+2026-04,origin eligibility,INDPRO/h12: missing outcome
+2026-04,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-04,origin eligibility,UNRATE/h12: missing outcome
+2026-05,origin eligibility,INDPRO/h6: missing outcome
+2026-05,origin eligibility,INDPRO/h12: missing outcome
+2026-05,origin eligibility,CPIAUCSL/h6: missing outcome
+2026-05,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-05,origin eligibility,UNRATE/h6: missing outcome
+2026-05,origin eligibility,UNRATE/h12: missing outcome
+2026-06,origin eligibility,INDPRO/h6: missing outcome
+2026-06,origin eligibility,INDPRO/h12: missing outcome
+2026-06,origin eligibility,CPIAUCSL/h6: missing outcome
+2026-06,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-06,origin eligibility,UNRATE/h6: missing outcome
+2026-06,origin eligibility,UNRATE/h12: missing outcome
+2026-07,origin eligibility,INDPRO/h6: missing outcome
+2026-07,origin eligibility,INDPRO/h12: missing outcome
+2026-07,origin eligibility,CPIAUCSL/h6: missing outcome
+2026-07,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-07,origin eligibility,UNRATE/h6: missing outcome
+2026-07,origin eligibility,UNRATE/h12: missing outcome
+2026-08,origin eligibility,INDPRO/h3: missing outcome
+2026-08,origin eligibility,INDPRO/h6: missing outcome
+2026-08,origin eligibility,INDPRO/h12: missing outcome
+2026-08,origin eligibility,CPIAUCSL/h3: missing outcome
+2026-08,origin eligibility,CPIAUCSL/h6: missing outcome
+2026-08,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-08,origin eligibility,UNRATE/h3: missing outcome
+2026-08,origin eligibility,UNRATE/h6: missing outcome
+2026-08,origin eligibility,UNRATE/h12: missing outcome
+2026-09,origin eligibility,INDPRO/h3: missing outcome
+2026-09,origin eligibility,INDPRO/h6: missing outcome
+2026-09,origin eligibility,INDPRO/h12: missing outcome
+2026-09,origin eligibility,CPIAUCSL/h3: missing outcome
+2026-09,origin eligibility,CPIAUCSL/h6: missing outcome
+2026-09,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-09,origin eligibility,UNRATE/h3: missing outcome
+2026-09,origin eligibility,UNRATE/h6: missing outcome
+2026-09,origin eligibility,UNRATE/h12: missing outcome
+2026-10,origin eligibility,INDPRO: group 4 coverage 0.667
+2026-10,origin eligibility,INDPRO: group 5 coverage 0.692
+2026-10,origin eligibility,INDPRO: group 8 coverage 0.750
+2026-10,origin eligibility,CPIAUCSL: group 4 coverage 0.667
+2026-10,origin eligibility,CPIAUCSL: group 5 coverage 0.692
+2026-10,origin eligibility,CPIAUCSL: group 8 coverage 0.750
+2026-10,origin eligibility,UNRATE: group 4 coverage 0.667
+2026-10,origin eligibility,UNRATE: group 5 coverage 0.692
+2026-10,origin eligibility,UNRATE: group 8 coverage 0.750
+2026-10,origin eligibility,INDPRO/h1: missing outcome
+2026-10,origin eligibility,INDPRO/h3: missing outcome
+2026-10,origin eligibility,INDPRO/h6: missing outcome
+2026-10,origin eligibility,INDPRO/h12: missing outcome
+2026-10,origin eligibility,CPIAUCSL/h1: missing outcome
+2026-10,origin eligibility,CPIAUCSL/h3: missing outcome
+2026-10,origin eligibility,CPIAUCSL/h6: missing outcome
+2026-10,origin eligibility,CPIAUCSL/h12: missing outcome
+2026-10,origin eligibility,UNRATE/h1: missing outcome
+2026-10,origin eligibility,UNRATE/h3: missing outcome
+2026-10,origin eligibility,UNRATE/h6: missing outcome
+2026-10,origin eligibility,UNRATE/h12: missing outcome

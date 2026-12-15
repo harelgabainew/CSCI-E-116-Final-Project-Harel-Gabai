@@ -1,0 +1,50 @@
+{
+  "n_months": 814,
+  "n_series": 126,
+  "start": "1959-01",
+  "end": "2026-10",
+  "duplicate_months": 0,
+  "missing_months": [],
+  "invalid_numeric_strings": 0,
+  "nonfinite": 964,
+  "unmatched": [],
+  "group_counts": {
+    "1": 16,
+    "2": 31,
+    "3": 10,
+    "4": 10,
+    "5": 13,
+    "6": 22,
+    "7": 20,
+    "8": 4
+  },
+  "targets": {
+    "INDPRO": {
+      "name": "Industrial production",
+      "unit": "% log points",
+      "level_unit": "Index, 2022=100",
+      "first": "1959-01",
+      "last": "2026-10",
+      "missing": 0,
+      "metadata": "IP Index"
+    },
+    "CPIAUCSL": {
+      "name": "Consumer prices",
+      "unit": "% log points",
+      "level_unit": "Index, 1982-84=100",
+      "first": "1959-01",
+      "last": "2026-10",
+      "missing": 1,
+      "metadata": "CPI : All Items"
+    },
+    "UNRATE": {
+      "name": "Unemployment",
+      "unit": "percentage points",
+      "level_unit": "%",
+      "first": "1959-01",
+      "last": "2026-10",
+      "missing": 1,
+      "metadata": "Civilian Unemployment Rate"
+    }
+  }
+}

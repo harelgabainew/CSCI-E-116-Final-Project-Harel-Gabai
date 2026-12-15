@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary
+*.pptx binary
+# These bytes are referenced by provenance hashes and must survive checkout.
+data/** -text
+artifacts/** -text
+docs/*.json -text
+# Generated figure XML is retained byte for byte and reviewed visually.
+report/figures/phase2/*.svg -text -diff
+
+*.docx binary
+# Preserve the approved speaker notes byte for byte.
+report/presentation_script.md -text

@@ -1,0 +1,128 @@
+:root .topbar{height:64px}.app-main{padding:20px 30px;max-width:1380px}.app-main .tabs{gap:24px;margin-bottom:0}.app-main .tabs button{font-size:14px;padding:13px 0}.app-main .view{padding-top:22px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.app-main .context-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:18px;padding:14px;box-shadow:none}.app-main .context-controls .comparison-controls{display:contents}.app-main .context-controls label{font-size:11px;letter-spacing:.4px;gap:5px;color:#4a626e;text-transform:none}.app-main .context-controls select{font-size:13px;min-height:42px;width:100%;padding:9px 28px 9px 9px}.app-main .context-controls .reset{align-self:end;height:42px;justify-content:center}.app-main .selection-line{font-size:12px;margin:10px 2px 0;color:#536b76}
+.app-main .discovery-lead{padding:30px 34px;margin:0;gap:24px;border-radius:8px}.app-main .discovery-lead h2{color:white;font-size:clamp(26px,2.5vw,35px);line-height:1.22;letter-spacing:-.7px;max-width:850px;margin:0 0 14px}.app-main .discovery-lead p{font-size:15px;margin-bottom:18px}.app-main .discovery-lead .eyebrow{font-size:11px;margin-bottom:14px}.app-main .discovery-lead .primary{font-size:14px;min-height:44px}.app-main .question-mark{font-size:66px;padding:12px 0;min-width:160px}.app-main .question-mark span{font-size:12px}.app-main .question-mark strong{font-size:18px;margin-top:18px}.study-scale{display:flex;justify-content:space-between;gap:18px;padding:21px 4px 23px}.study-scale>div{display:flex;align-items:baseline;gap:8px}.study-scale strong{font-size:23px;color:#153443}.study-scale span{font-size:12px;color:#526a76}
+.app-main .discovery-grid{gap:18px}.app-main .discovery-card{padding:23px 26px 18px;border-top:4px solid #126b87;border-radius:7px;display:grid;grid-template-columns:1fr 1fr;column-gap:23px;align-items:start;transition:transform .15s,box-shadow .15s}.app-main .discovery-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px #15344312}.app-main .discovery-card h2{grid-column:1/-1;font-size:22px;line-height:1.25;margin-bottom:14px}.app-main .discovery-card svg{grid-column:2;grid-row:2/5;width:100%;align-self:center;overflow:visible}.app-main .discovery-card small{grid-column:1;font-size:11px;line-height:1.5;color:#55707b;margin-bottom:10px}.app-main .discovery-card p{grid-column:1;font-size:14px;line-height:1.55;margin-bottom:9px}.app-main .discovery-card .text-button{grid-column:1/-1;font-size:13px;margin-top:5px}.mini-label{font-size:13px;fill:#435c69}.mini-value{font-size:14px;font-weight:650;fill:#153443}.app-main .card-metric{border-top-color:#ad4b22}.app-main .card-horizon{border-top-color:#153443}.app-main .card-instability{border-top-color:#77516d}
+.app-main .section-heading{margin-bottom:18px}.app-main .section-heading p{font-size:14px}.app-main .caption{font-size:12px;color:#526b76}.app-main .comparison-definition,.app-main .result-reading{font-size:13px}.app-main .notice{font-size:13px;padding:11px 15px;margin-bottom:14px}.app-main .evidence dl>div{font-size:12px}.app-main .ranking-strip small,.app-main .ranking-strip span{font-size:12px}.app-main .recharts-cartesian-axis-tick-value{font-size:12px;fill:#536c78}.app-main .recharts-default-tooltip{font-size:13px}.app-main .edge-table,.app-main .forecast-comparison{font-size:12px}.app-main .edge-table td button{font-size:12px;min-height:40px}.app-main .forecast-layout{grid-template-columns:minmax(0,1fr) 330px;gap:22px}.app-main .chart.large{height:285px}.app-main .chart-legend{font-size:11px;gap:11px}.app-main .chart-panel{padding:16px}.app-main .forecast-summary{padding:18px}.quick-comparison{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}.quick-comparison caption{font-size:12px;text-align:left;color:#526b76;margin-bottom:12px}.quick-comparison td,.quick-comparison th{padding:10px 5px;text-align:right;border-bottom:1px solid #dce5e4}.quick-comparison th:first-child{text-align:left;max-width:130px;font-weight:600}.quick-comparison thead{font-size:11px;color:#526b76}.app-main .outcome{font-size:13px;gap:6px}.app-main .warning{font-size:12px;margin:12px 0 0}.app-main .replay-toolbar{padding:10px 12px;gap:12px;margin-bottom:16px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #15344309}.app-main .replay-toolbar .primary{font-size:14px;min-height:42px}.app-main .replay-toolbar .presets button{font-size:11px;min-height:36px}.app-main .episode-buttons{margin-bottom:12px;gap:8px}.app-main .episode-buttons button{font-size:13px;min-height:42px}.app-main .replay-explanation{padding:18px 22px;margin:16px 0}.app-main .replay-explanation h3{margin-bottom:10px}.app-main .reveal-stats{margin:12px 0;gap:15px}.app-main .reveal-stats strong{font-size:27px}.app-main .replay-explanation p{font-size:13px;margin-bottom:10px}.app-main .replay-explanation summary{font-size:13px}.forecast-details{margin-top:18px;border-top:1px solid #cadad9;padding-top:12px}.forecast-details>summary{cursor:pointer;color:#126b87;font-size:13px;font-weight:600}.app-main .methods summary{font-size:14px}.app-main .method-grid p{font-size:13px}.app-main .downloads a{font-size:12px}
+@media(max-width:1100px){.app-main .tabs{gap:16px}.app-main .tabs button{font-size:12px}.study-scale{flex-wrap:wrap;justify-content:flex-start;gap:12px 24px}.app-main .discovery-card{grid-template-columns:1fr;padding:20px}.app-main .discovery-card h2{font-size:21px}.app-main .discovery-card svg{grid-column:1;grid-row:auto;max-height:115px;margin:4px 0 12px}.app-main .discovery-card small{grid-row:2}.app-main .discovery-card p{grid-row:4}.app-main .discovery-card .text-button{grid-row:5}.app-main .forecast-layout{grid-template-columns:minmax(0,1fr) 300px;gap:16px}.app-main .presets{display:none}}
+@media(max-width:760px){:root .topbar{height:60px}.app-main{padding:10px 16px 15px}.app-main .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}.app-main .tabs button{font-size:11px;min-height:58px;padding:8px 3px;gap:5px}.app-main .view{padding-top:18px}.app-main .context-controls{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px;gap:10px;margin-top:12px}.app-main .context-controls select{font-size:12px}.app-main .context-controls .reset{grid-column:auto;justify-self:stretch}.app-main .selection-line{font-size:11px;line-height:1.5}.app-main .discovery-lead{padding:23px}.app-main .discovery-lead h2{font-size:27px;line-height:1.25}.app-main .discovery-lead p{font-size:14px}.study-scale{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;padding:18px 0}.study-scale>div{gap:7px}.study-scale strong{font-size:21px}.study-scale span{font-size:11px}.study-scale>div:last-child{grid-column:1/-1}.app-main .discovery-grid{grid-template-columns:1fr;gap:15px}.app-main .discovery-card{padding:20px}.app-main .discovery-card svg{max-height:130px}.app-main .discovery-card p{font-size:14px}.app-main .forecast-layout{grid-template-columns:1fr;gap:13px}.app-main .chart.large{height:250px}.app-main .chart-legend{font-size:11px}.app-main .forecast-summary .outcome{margin-top:12px}.app-main .quick-comparison{font-size:13px}.app-main .replay-toolbar{position:static;display:grid;grid-template-columns:1fr;gap:10px}.app-main .replay-toolbar .primary{width:100%;margin:0}.app-main .replay-toolbar .stepper{min-width:0}.app-main .episode-buttons button{font-size:12px;flex:1}.app-main .reveal-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.app-main .reveal-stats strong{font-size:21px;overflow-wrap:anywhere}.app-main .reveal-stats span{font-size:11px}.app-main .replay-explanation{padding:16px}.app-main .signal-network{display:none}.app-main .edge-table{min-width:0;font-size:11px}.app-main .edge-table th{font-size:11px}.app-main .edge-table td button{font-size:11px;min-width:52px;padding:7px 4px}.app-main .heatmap td button{font-size:11px}.app-main .ranking-strip{grid-template-columns:1fr 1fr}.app-main .ranking-strip small,.app-main .ranking-strip span{font-size:11px}.app-main .factor-stats .metric-number>span,.app-main .factor-stats .metric-number small{font-size:10px}}
+
+/* Give the long information-set and comparator names room on narrow screens. */
+@media(min-width:1250px){
+ .view-replay .context-controls{grid-template-columns:1.1fr .75fr 1.55fr 1fr .6fr}
+ .view-atlas .context-controls,.view-network .context-controls,.view-lab .context-controls{grid-template-columns:1.1fr .7fr 1.7fr 1.35fr 1.55fr 1.25fr .6fr;gap:8px}
+ .view-lab .context-controls{grid-template-columns:1.1fr .7fr 1.7fr 1fr 1.4fr 1.65fr .6fr}
+ .view-discoveries .context-controls,.view-inspector .context-controls{grid-template-columns:1.15fr .75fr 1.75fr 1.8fr 1fr .62fr}
+ .app-main .context-controls select{padding-right:4px;font-size:12px}
+}
+@media(max-width:1249px){
+ .app-main .context-controls label:has(select:is([data-testid="model-select"],[aria-label="Underlying indicator"],[aria-label="Benchmark"],[aria-label="Loss function"],[aria-label="Origin period"])){grid-column:span 2}
+}
+
+.app-main .context-controls label{min-width:0;font-size:13px;letter-spacing:0}
+.app-main .context-controls select{min-width:0;font-size:13px}
+.app-main.view-discoveries .context-controls{margin-top:16px;border-top:3px solid #087f8c}
+.app-main.view-discoveries .view{padding-top:16px}
+.app-main .economy .guide-row div{position:relative}
+.guide-row i{position:absolute;top:0}
+.guide-row em{position:absolute;top:-2px;height:10px;border-left:1px solid #d9e8ea}
+.guide-row[data-model=ar] i{background:#ffb38b}
+.guide-row span{overflow-wrap:anywhere}
+.indicator-evidence{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;padding:14px 18px;background:#e6f3f1;color:#153443;font-size:14px}
+.indicator-evidence div{flex:1 1 380px}
+.indicator-evidence p{margin:4px 0}
+.indicator-evidence small{font-size:13px}
+.signal-network .network-node[aria-pressed=true] text,.signal-network .network-node:is(:hover,:focus) text{fill:#006d78;font-weight:700;text-decoration:underline}
+.signal-network .network-node[aria-pressed=true] circle{fill:#087f8c}
+@media(min-width:761px) and (max-width:1249px){
+ .app-main .context-controls{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .app-main .context-controls select{padding-right:6px}
+}
+@media(max-width:760px){
+ .app-main .context-controls select{padding:8px 5px}
+ .app-main .context-controls label{font-size:12px}
+ .app-main .context-controls{gap:8px;padding:10px}
+ .view-discoveries .context-controls label:has(select[data-testid="model-select"]){grid-row:1}
+ .app-main .economy figure{min-width:0}
+ .app-main .economy .guide-row{font-size:12px}
+}
+
+/* Keep the full-test result visible before the guided investigation. */
+.study-intro{display:grid;grid-template-columns:1.65fr 1fr;gap:2rem;align-items:center;margin:1rem 0}
+.study-intro h1{font-size:clamp(1.5rem,2vw,2rem);letter-spacing:-.025em;line-height:1.13;margin:0 0 .5rem}
+.study-intro p{font-size:1rem;line-height:1.4;margin:0;color:#355462}
+.study-result{padding-left:1.25rem;border-left:3px solid #087f8c}
+.study-result p{font-size:.9rem;text-wrap:pretty}
+.study-result .eyebrow{font-size:.75rem;color:#106571;margin:0 0 .25rem}
+.study-result strong{font-weight:750;font-size:1.24rem;color:#0b6074}
+.app-main section.economy{padding:1.15rem 1.6rem}
+.app-main section.economy h2{font-size:1.45rem;margin-bottom:.5rem}
+.app-main section.economy p{margin-bottom:.65rem}
+.app-main section.economy .eyebrow{font-size:.75rem;color:#9ce3dc}
+.app-main section.economy figure{padding:.8rem 1rem}
+.app-main section.economy figure p{margin:.55rem 0}
+.app-main section.economy .guide-row{margin-bottom:.5rem;gap:2px}
+.app-main .study-scale{padding:12px 4px}
+.finding{min-width:0}
+.app-main .discovery-grid{align-items:start}
+.finding .discovery-card{width:100%}
+.finding .discovery-card small{font-size:.8125rem}
+.count-breakdown{background:white;border:1px solid #d1e1e1;border-radius:5px;margin-top:4px}
+.count-breakdown summary,.coverage-note summary{color:#095f70;font-size:.875rem;cursor:pointer;font-weight:600}
+.count-breakdown summary{padding:.7rem 1rem}
+.count-breakdown[open]{padding:0 1rem}
+.count-breakdown[open] summary{padding-inline:0}
+.count-breakdown p,.app-main .coverage-note p,.method-credit p{font-size:.875rem;line-height:1.55;margin:.5rem 0}
+.app-main .count-breakdown table,.app-main .coverage-note table{width:100%;min-width:0;font-size:.875rem;white-space:normal}
+.app-main :is(.count-breakdown,.coverage-note) :is(th,td){padding:.48rem;text-align:right;white-space:normal}
+.app-main :is(.count-breakdown,.coverage-note) th:first-child{text-align:left}
+.app-main :is(.count-breakdown,.coverage-note) caption{text-align:left;font-weight:600;padding:.55rem 0}
+.count-breakdown tfoot{background:#e6f3f1;font-weight:bold}
+.app-main .method-grid p{font-size:1rem;line-height:1.55;margin:.5rem 0 1rem}
+.method-grid>div,.interval-note>div{min-width:0}
+.model-equation{font:600 1.125rem/1.55 Georgia,serif;background:#e6f3f1;color:#123947;padding:.8rem;border-left:3px solid #087f8c;margin:.75rem 0}
+.coverage-note{margin:.75rem 0;max-width:44rem}
+.coverage-note[open]{padding:.875rem;background:white;border:1px solid #bed8db;border-radius:4px}
+.origin-actions{margin-top:.85rem;border-top:1px solid #cfdddd;padding-top:.65rem}
+.origin-actions .caption{margin:.35rem 0;font-size:.8125rem}
+.app-main .origin-actions .primary{margin-top:.45rem;padding:.7rem .55rem;font-size:.875rem;white-space:normal}
+.origin-warning{padding:.65rem;background:#fdf2e5;border-left:3px solid #ad4b22}
+.origin-warning p{font-size:.875rem;color:#73380e;margin:0 0 .35rem}
+.origin-warning button{padding:.55rem .45rem;font-size:.8125rem;color:#124b5a;font-weight:600;text-align:left}
+.app-main :is(.controls,.period-control,.inline-select) select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 7l5 5 5-5' stroke='%23153443' stroke-width='1.8' fill='none'/%3E%3C/svg%3E");background-position:right 6px center;background-size:16px;background-repeat:no-repeat;padding-right:26px}
+.app-main .context-controls select{padding-right:24px}
+.app-main .context-controls label{font-size:.875rem}
+.app-main .context-controls select[data-testid="model-select"]{text-overflow:ellipsis}
+.app-main .context-controls select[aria-label="Underlying indicator"]{text-overflow:ellipsis}
+.scroll-cue{display:none}
+@media(max-width:980px){
+ .study-intro{grid-template-columns:1fr;gap:.75rem}
+ .study-result{padding-left:.75rem}
+ .app-main section.economy{padding:1rem}
+}
+@media(max-width:760px){
+ .app-main .scroll-cue{display:block;font-size:.8125rem;color:#126476;margin:.65rem 0}
+ .study-intro h1{font-size:1.45rem}
+ .app-main .study-scale{flex-wrap:wrap;gap:10px}
+ .app-main :is(.coverage-note,.count-breakdown) :is(th,td){font-size:.8125rem;padding:.35rem .18rem}
+ .app-main .view .interval-note{display:block}
+ .app-main .view .interval-note>svg{display:none}
+ .app-main .heatmap td button{font-size:.75rem}
+ .app-main .context-controls select{padding-left:6px}
+}
+@media(min-width:981px){
+ .app-main.view-discoveries .context-controls{margin-top:.7rem;padding-block:.625rem}
+ .view-discoveries .study-intro{margin-block:.8rem .7rem}
+ .app-main.view-discoveries .view{padding-top:.75rem}
+ .app-main section.economy{padding-block:.8rem}
+ .app-main .study-scale{padding-block:.5rem}
+ .app-main .discovery-card{padding-top:1rem}
+ .app-main section.economy .guide-row:last-of-type{margin-bottom:.28rem}
+ .view-discoveries .guide-links{margin-top:0}
+}
+@media(min-width:1250px) and (max-width:1379px){
+ .app-main.view-discoveries .study-intro{grid-template-columns:1.6fr 1fr;gap:1rem}
+ .study-result{padding-left:.9rem}
+}
+@media(max-width:760px){
+ .app-main .context-controls label{font-size:.8125rem}
+}

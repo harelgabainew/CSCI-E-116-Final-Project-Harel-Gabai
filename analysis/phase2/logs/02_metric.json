@@ -1,0 +1,232 @@
+{
+  "tasks": 12,
+  "different_winners": 5,
+  "zero_rmse_factor_mae_tasks": 4,
+  "winners": [
+    {
+      "target": "CPIAUCSL",
+      "horizon": 1,
+      "rmse_winner": "domain_8",
+      "lowest_rmse": 0.259770183352697,
+      "mae_winner": "domain_8",
+      "lowest_mae": 0.175617264653777,
+      "same_winner": true,
+      "rank_correlation": 0.8296703296703296
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 3,
+      "rmse_winner": "domain_8",
+      "lowest_rmse": 0.710694484668636,
+      "mae_winner": "domain_8",
+      "lowest_mae": 0.47906770934473,
+      "same_winner": true,
+      "rank_correlation": 0.9670329670329673
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 6,
+      "rmse_winner": "domain_8",
+      "lowest_rmse": 1.21415304291228,
+      "mae_winner": "ar",
+      "lowest_mae": 0.833575882635698,
+      "same_winner": false,
+      "rank_correlation": 0.9670329670329673
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 12,
+      "rmse_winner": "domain_3",
+      "lowest_rmse": 1.9621813188151,
+      "mae_winner": "domain_3",
+      "lowest_mae": 1.43267599189985,
+      "same_winner": true,
+      "rank_correlation": 0.7032967032967032
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 1,
+      "rmse_winner": "zero",
+      "lowest_rmse": 1.33947859320265,
+      "mae_winner": "zero",
+      "lowest_mae": 0.635147674034491,
+      "same_winner": true,
+      "rank_correlation": 0.8406593406593408
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 3,
+      "rmse_winner": "zero",
+      "lowest_rmse": 2.4945130661359,
+      "mae_winner": "domain_4",
+      "lowest_mae": 1.22085486898688,
+      "same_winner": false,
+      "rank_correlation": 0.7692307692307692
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 6,
+      "rmse_winner": "zero",
+      "lowest_rmse": 3.37570063226702,
+      "mae_winner": "domain_4",
+      "lowest_mae": 1.95112648239889,
+      "same_winner": false,
+      "rank_correlation": 0.8791208791208792
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 12,
+      "rmse_winner": "zero",
+      "lowest_rmse": 4.87573790053594,
+      "mae_winner": "zero",
+      "lowest_mae": 3.27011458700069,
+      "same_winner": true,
+      "rank_correlation": 0.7197802197802198
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 1,
+      "rmse_winner": "zero",
+      "lowest_rmse": 0.760447593846167,
+      "mae_winner": "zero",
+      "lowest_mae": 0.209954751131222,
+      "same_winner": true,
+      "rank_correlation": 0.5714285714285714
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 3,
+      "rmse_winner": "zero",
+      "lowest_rmse": 1.28131366412848,
+      "mae_winner": "zero",
+      "lowest_mae": 0.454751131221719,
+      "same_winner": true,
+      "rank_correlation": 0.7252747252747253
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 6,
+      "rmse_winner": "zero",
+      "lowest_rmse": 1.6358677661768,
+      "mae_winner": "domain_2",
+      "lowest_mae": 0.71629498870587,
+      "same_winner": false,
+      "rank_correlation": 0.5054945054945056
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 12,
+      "rmse_winner": "zero",
+      "lowest_rmse": 2.0247451099289,
+      "mae_winner": "domain_2",
+      "lowest_mae": 1.17755823522255,
+      "same_winner": false,
+      "rank_correlation": -0.14835164835164835
+    }
+  ],
+  "reversals": [
+    {
+      "target": "INDPRO",
+      "horizon": 3,
+      "mae_winner": "domain_4",
+      "model_rmse": 2.88319637766529,
+      "zero_rmse": 2.4945130661359,
+      "model_mae": 1.22085486898688,
+      "zero_mae": 1.272663403952,
+      "mae_skill_vs_zero_pct": 4.070874891525844,
+      "rmse_skill_vs_zero_pct": -15.581530391880282,
+      "top3_gap_share_pct": 134.86217377343294,
+      "top3_origins": "2020-04;2020-05;2020-11",
+      "top1_model_sse_share_pct": 35.15062361345841,
+      "top1_origin": "2020-04"
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 6,
+      "mae_winner": "domain_4",
+      "model_rmse": 3.97067155692117,
+      "zero_rmse": 3.37570063226702,
+      "model_mae": 1.95112648239889,
+      "zero_mae": 1.99736461851067,
+      "mae_skill_vs_zero_pct": 2.3149572032700405,
+      "rmse_skill_vs_zero_pct": -17.625109257824946,
+      "top3_gap_share_pct": 118.19366896621402,
+      "top3_origins": "2020-04;2020-05;2009-05",
+      "top1_model_sse_share_pct": 34.37878576853124,
+      "top1_origin": "2020-04"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 6,
+      "mae_winner": "domain_2",
+      "model_rmse": 2.24688726503507,
+      "zero_rmse": 1.6358677661768,
+      "model_mae": 0.71629498870587,
+      "zero_mae": 0.747058823529412,
+      "mae_skill_vs_zero_pct": 4.117993637796957,
+      "rmse_skill_vs_zero_pct": -37.35139914678365,
+      "top3_gap_share_pct": 112.67766787677259,
+      "top3_origins": "2020-04;2020-05;2020-10",
+      "top1_model_sse_share_pct": 57.50327581173387,
+      "top1_origin": "2020-04"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 12,
+      "mae_winner": "domain_2",
+      "model_rmse": 2.83491315433941,
+      "zero_rmse": 2.0247451099289,
+      "model_mae": 1.17755823522255,
+      "zero_mae": 1.21221719457014,
+      "mae_skill_vs_zero_pct": 2.859137743866136,
+      "rmse_skill_vs_zero_pct": -40.01333503351241,
+      "top3_gap_share_pct": 113.13854823596293,
+      "top3_origins": "2020-04;2019-04;2020-05",
+      "top1_model_sse_share_pct": 58.869188425414436,
+      "top1_origin": "2020-04"
+    }
+  ],
+  "omission_diagnostics": [
+    {
+      "target": "INDPRO",
+      "horizon": 3,
+      "model_id": "domain_4",
+      "excluded_origins": "2020-04;2020-05;2020-11",
+      "n_remaining": 218,
+      "model_rmse": 2.0909629461908636,
+      "zero_rmse": 2.260719396533369,
+      "selection": "three largest positive model-minus-zero squared-error contributions, post-hoc"
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 6,
+      "model_id": "domain_4",
+      "excluded_origins": "2020-04;2020-05;2009-05",
+      "n_remaining": 218,
+      "model_rmse": 3.0290384076121293,
+      "zero_rmse": 3.159310076416467,
+      "selection": "three largest positive model-minus-zero squared-error contributions, post-hoc"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 6,
+      "model_id": "domain_2",
+      "excluded_origins": "2020-04;2020-05;2020-10",
+      "n_remaining": 218,
+      "model_rmse": 1.3874269019318752,
+      "zero_rmse": 1.4932723747933936,
+      "selection": "three largest positive model-minus-zero squared-error contributions, post-hoc"
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 12,
+      "model_id": "domain_2",
+      "excluded_origins": "2020-04;2019-04;2020-05",
+      "n_remaining": 218,
+      "model_rmse": 1.57099637270109,
+      "zero_rmse": 1.7298645012429588,
+      "selection": "three largest positive model-minus-zero squared-error contributions, post-hoc"
+    }
+  ],
+  "note": "Ranking and influential-origin selections are retrospective; no rows removed from the original evaluation."
+}

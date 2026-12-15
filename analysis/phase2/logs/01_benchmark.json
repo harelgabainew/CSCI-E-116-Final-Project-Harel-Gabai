@@ -1,0 +1,102 @@
+{
+  "verified_saved_metric_rows": 780,
+  "max_absolute_metric_difference": 1.7763568394002505e-15,
+  "test_forecasts": 34476,
+  "matched_origins": 221,
+  "latest_excluded": 156,
+  "full_test_counts": [
+    {
+      "period": "all",
+      "metric": "mae",
+      "benchmark": "ar",
+      "positive": 34,
+      "comparisons": 96
+    },
+    {
+      "period": "all",
+      "metric": "mae",
+      "benchmark": "both",
+      "positive": 15,
+      "comparisons": 96
+    },
+    {
+      "period": "all",
+      "metric": "mae",
+      "benchmark": "zero",
+      "positive": 50,
+      "comparisons": 96
+    },
+    {
+      "period": "all",
+      "metric": "rmse",
+      "benchmark": "ar",
+      "positive": 48,
+      "comparisons": 96
+    },
+    {
+      "period": "all",
+      "metric": "rmse",
+      "benchmark": "both",
+      "positive": 8,
+      "comparisons": 96
+    },
+    {
+      "period": "all",
+      "metric": "rmse",
+      "benchmark": "zero",
+      "positive": 32,
+      "comparisons": 96
+    }
+  ],
+  "both_rmse_winners": [
+    {
+      "target": "CPIAUCSL",
+      "horizon": 1,
+      "model_id": "domain_4",
+      "skill_pct": 0.019977321549424776
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 1,
+      "model_id": "domain_8",
+      "skill_pct": 2.4611637587610313
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 3,
+      "model_id": "domain_7",
+      "skill_pct": 0.3343272022676591
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 3,
+      "model_id": "domain_8",
+      "skill_pct": 0.660363758925897
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 6,
+      "model_id": "domain_7",
+      "skill_pct": 0.08546512975028397
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 6,
+      "model_id": "domain_8",
+      "skill_pct": 0.10668794621020439
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 12,
+      "model_id": "domain_3",
+      "skill_pct": 0.31653275123560976
+    },
+    {
+      "target": "CPIAUCSL",
+      "horizon": 12,
+      "model_id": "domain_7",
+      "skill_pct": 0.20797417380196137
+    }
+  ],
+  "note": "Both is a retrospective lower aggregate benchmark loss, separately within target, horizon, period and metric; never a prospective selection rule."
+}

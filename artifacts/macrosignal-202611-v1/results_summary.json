@@ -1,0 +1,94 @@
+{
+  "positive_domain_cells": 48,
+  "total_domain_cells": 96,
+  "atlas_limit": 30.0,
+  "best_domain": {
+    "target": "UNRATE",
+    "horizon": 1,
+    "model_id": "domain_4",
+    "split": "test",
+    "period": "all",
+    "n": 221,
+    "start": "2007-01",
+    "end": "2025-08",
+    "endpoint_start": "2007-02",
+    "endpoint_end": "2025-09",
+    "unit": "percentage points",
+    "rmse": 1.0512168205966832,
+    "mae": 0.29743011943612796,
+    "bias": -0.06807618616379763,
+    "baseline_rmse": 1.129502180142342,
+    "skill_pct": 6.930961349343578,
+    "interval_n": 221,
+    "interval_coverage": 0.7058823529411765,
+    "interval_mean_width": 0.37082509040263095
+  },
+  "worst_domain": {
+    "target": "INDPRO",
+    "horizon": 1,
+    "model_id": "domain_2",
+    "split": "test",
+    "period": "all",
+    "n": 221,
+    "start": "2007-01",
+    "end": "2025-08",
+    "endpoint_start": "2007-02",
+    "endpoint_end": "2025-09",
+    "unit": "% log points",
+    "rmse": 1.940373306775787,
+    "mae": 0.7487469002397454,
+    "bias": 0.008273243067017964,
+    "baseline_rmse": 1.5084455062651063,
+    "skill_pct": -28.633967797758153,
+    "interval_n": 221,
+    "interval_coverage": 0.7194570135746606,
+    "interval_mean_width": 1.2178750808235221
+  },
+  "global3_positive_tasks": 4,
+  "interval_coverage_range": [
+    0.5882352941176471,
+    0.8642533936651584
+  ],
+  "worst_ar_errors": [
+    {
+      "target": "INDPRO",
+      "horizon": 12,
+      "origin": "2020-04",
+      "yhat": -21.994993445390232,
+      "actual": 15.31793553524654,
+      "error": 37.31292898063677
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 6,
+      "origin": "2020-04",
+      "yhat": -17.073902090611433,
+      "actual": 13.473631147338885,
+      "error": 30.54753323795032
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 12,
+      "origin": "2020-05",
+      "yhat": -11.317965502321924,
+      "actual": 14.507452045181862,
+      "error": 25.825417547503786
+    },
+    {
+      "target": "INDPRO",
+      "horizon": 3,
+      "origin": "2020-04",
+      "yhat": -11.293013493462146,
+      "actual": 11.705662493448248,
+      "error": 22.998675986910392
+    },
+    {
+      "target": "UNRATE",
+      "horizon": 12,
+      "origin": "2020-04",
+      "yhat": 13.697574486462281,
+      "actual": -8.700000000000001,
+      "error": -22.397574486462283
+    }
+  ]
+}

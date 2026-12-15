@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "protected_inputs": 71,
+  "tables": {
+    "comparisons": 4680,
+    "rolling_verified": 29016,
+    "historical_episodes": 12,
+    "influence_sensitivity": 1560
+  },
+  "bytes": 8378100,
+  "sha256": "de6f4d380cc0891344941b1d2a34205e4a058328ffa9b784f0df43c412434b71",
+  "source_hashes": {
+    "comparisons": "b8e77376406da352d5ea0f6c16ecbfe3bf3c08c901f08a43c823ceec3f3b4351",
+    "rolling_verified": "b14358d61b69c175268d21e4d15a73dd69489fa3dc5c7b7b2d5862ccf63061f7",
+    "historical_episodes": "1471083680d178aa7c84ae946c67db35a7787a100f2f2dd284c9130bc8feb67e",
+    "influence_sensitivity": "156b5fb0f0969b0a24a14e03286c254a9b5dd61f4b43d6d5511bdc1d57a3e9ac"
+  },
+  "model_refits": 0
+}

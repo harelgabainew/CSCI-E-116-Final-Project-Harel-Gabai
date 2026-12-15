@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pytest
+pyyaml
+requests
+beautifulsoup4
+openpyxl
+reportlab
+pymupdf
+threadpoolctl

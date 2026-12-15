@@ -1,0 +1,45 @@
+import {test,expect} from '@playwright/test';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+
+test('slide 8 replay and atlas agree with the offline evidence',async({page,baseURL})=>{
+ await page.route('**/*',r=>r.request().url().startsWith(baseURL!)||r.request().url().startsWith('file:')?r.continue():r.abort());
+ await page.goto('/');
+ await expect(page.getByRole('tab',{name:'Research discoveries'})).toHaveAttribute('aria-selected','true');
+ await page.getByRole('button',{name:'Investigate April 2020'}).click();
+ const forecast=page.getByTestId('forecast-comparison');
+ await expect(page.getByTestId('withheld-outcome')).toBeVisible();
+ for(const value of ['38.4355','28.4976','14.8000','Withheld'])await expect(forecast).toContainText(value);
+ await expect(page.getByTestId('replay-contribution')).toHaveCount(0);
+ await page.getByRole('button',{name:'Reveal outcome',exact:true}).click();
+ await expect(forecast).toContainText('-8.7000');
+ await expect(page.getByTestId('replay-contribution')).toContainText('58.87%');
+ await page.getByText('Retrospective sensitivity analysis',{exact:false}).click();
+ for(const value of ['−40.01%','+6.20%'])await expect(page.getByTestId('replay-contribution')).toContainText(value);
+ await page.screenshot({path:'../tmp/demo-replay.png',fullPage:true});
+ await page.getByRole('tab',{name:'Predictive atlas'}).click();
+ for(const [label,value] of [['Outcome','Unemployment'],['Horizon','12 months'],['Economic domain / model','Global PCA · 3 factors'],['Loss function','RMSE · large-error sensitive'],['Benchmark','AR · target history'],['Origin period','2020-2021']])await page.getByLabel(label,{exact:true}).selectOption({label:value});
+ const count=page.getByTestId('selected-evidence').locator('div').filter({hasText:'Matched origins'}).locator('dd');
+ await expect(count).toHaveText('24');
+ await expect(page.getByTestId('selected-loss')).toHaveText('5.4766');
+ await expect(page.getByTestId('selected-skill')).toContainText('+15.59');
+ await page.getByLabel('Benchmark',{exact:true}).selectOption({label:'Both baselines · lower aggregate loss'});
+ await expect(page.getByTestId('selected-skill')).toContainText('-60.45');
+ await expect(page.getByTestId('selected-evidence')).toContainText('5.4766');
+ await expect(count).toHaveText('24');
+ await expect(page.getByTestId('selected-loss')).toHaveText('5.4766');
+ await page.screenshot({path:'../tmp/demo-atlas.png',fullPage:true});
+ // Separate cross-view regression after the timed demonstration.
+ await page.getByRole('tab',{name:'Signal network'}).click();
+ await page.getByTestId('edge-2-UNRATE').focus();await page.keyboard.press('Enter');
+ await expect(page.getByTestId('selected-skill')).toContainText('-106.40');
+ await expect(page.getByTestId('selected-evidence')).toContainText('7.0448');
+ await expect(page.getByTestId('selected-evidence')).toContainText('3.4132');
+ await page.screenshot({path:'../tmp/final-demo-network.png',fullPage:true});
+ const root=process.env.MACROSIGNAL_PACKAGE_ROOT??path.resolve('..');
+ await page.goto(pathToFileURL(path.join(root,'report/demo_fallback.html')).href);
+ await page.locator('summary').first().click();
+ await page.locator('summary').last().click();
+ for(const value of ['58.87%','32.3355','+6.20%','+15.59%','-60.45%','-106.40%','5.4766','7.0448','3.4132'])await expect(page.locator('body')).toContainText(value);
+ await page.screenshot({path:'../tmp/final-demo-fallback.png',fullPage:true});
+});

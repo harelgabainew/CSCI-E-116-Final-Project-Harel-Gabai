@@ -1,0 +1,5 @@
+target,horizon,model_id,excluded_origins,n_remaining,model_rmse,zero_rmse,selection
+INDPRO,3,domain_4,2020-04;2020-05;2020-11,218,2.09096294619086,2.26071939653337,"three largest positive model-minus-zero squared-error contributions, post-hoc"
+INDPRO,6,domain_4,2020-04;2020-05;2009-05,218,3.02903840761213,3.15931007641647,"three largest positive model-minus-zero squared-error contributions, post-hoc"
+UNRATE,6,domain_2,2020-04;2020-05;2020-10,218,1.38742690193188,1.49327237479339,"three largest positive model-minus-zero squared-error contributions, post-hoc"
+UNRATE,12,domain_2,2020-04;2019-04;2020-05,218,1.57099637270109,1.72986450124296,"three largest positive model-minus-zero squared-error contributions, post-hoc"
