@@ -4,7 +4,7 @@
 Mapping Economic Predictive Information Across Time<br>
 Harel Gabai · Harvard Extension School · CSCI E-116 · Dynamic Modeling and Forecasting in Big Data
 
-[Explore MacroSignal](https://macrosignal.harel-gabai-7431.chatgpt.site/) · [Research report](report/MacroSignal_Report.pdf) · [Slides](report/MacroSignal_Slides.pdf) · [Detailed findings](analysis/phase2/FINDINGS.md)
+[Explore MacroSignal](https://macrosignal.harel-gabai-7431.chatgpt.site/) · [Research report](report/Harel_Gabai_CSCI_E-116_Final_Project_MacroSignal_Report.pdf) · [Slides](report/Harel_Gabai_CSCI_E-116_Final_Project_MacroSignal_Presentation.pdf) · [Watch the presentation (9:57)](https://youtu.be/sCbMmxhg5Gw) · [Detailed findings](analysis/phase2/FINDINGS.md)
 
 **When does information from other parts of the economy improve a forecast beyond the target’s own history?** MacroSignal compares forecasts of US industrial production, consumer prices and unemployment at 1, 3, 6 and 12 months. The November 2026 FRED-MD snapshot supplies 126 monthly indicators in eight economic domains. At each eligible date, direct regressions use target history alone or add principal components estimated on earlier observations.
 
@@ -20,7 +20,7 @@ All 13 specifications share 221 test origins, yielding 34,476 scored forecasts. 
 
 In **Research Discoveries**, choose a domain, target and horizon. Open **Historical Replay** to predict the April 2021 unemployment rate before revealing it. In **Predictive Atlas**, switch the benchmark while keeping the dates fixed. **Signal Network**, **Forecast Laboratory** and **Factor Inspector** connect model comparisons to predictions, indicators and fitted weights. The AI-economy example illustrates one production forecast.
 
-[Editable report](report/MacroSignal_Report.docx) · [PowerPoint with notes](report/MacroSignal_Presentation.pptx) · [Timed narration](report/presentation_script.md) · [Demonstration](report/demo_instructions.md) · [Offline evidence](report/demo_fallback.html)
+[Editable report](report/Harel_Gabai_CSCI_E-116_Final_Project_MacroSignal_Report.docx) · [PowerPoint](report/Harel_Gabai_CSCI_E-116_Final_Project_MacroSignal_Presentation.pptx) · [Slide guide](report/presentation_script.md) · [Demonstration](report/demo_instructions.md) · [Offline evidence](report/demo_fallback.html)
 
 ## Run locally
 

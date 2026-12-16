@@ -11,7 +11,17 @@ if not __debug__:
     raise RuntimeError("Validation requires Python assertions")
 
 ROOT=Path(__file__).resolve().parents[1]
-parser=argparse.ArgumentParser();parser.add_argument('--stage',choices=['frontend','presentation','report','all'],default='all');parser.add_argument('--directory',default='report');parser.add_argument('--deck',default='MacroSignal_Presentation.pptx');args=parser.parse_args()
+STEM = 'Harel_Gabai_CSCI_E-116_Final_Project_MacroSignal'
+REPORT_DOCX = STEM + '_Report.docx'
+REPORT_PDF = STEM + '_Report.pdf'
+SLIDES_PDF = STEM + '_Presentation.pdf'
+VIDEO = 'https://youtu.be/sCbMmxhg5Gw'
+CODE = 'https://github.com/harelgabainew/CSCI-E-116-Final-Project-Harel-Gabai'
+parser = argparse.ArgumentParser()
+parser.add_argument('--stage', choices=['frontend', 'presentation', 'report', 'all'], default='all')
+parser.add_argument('--directory', default='report')
+parser.add_argument('--deck', default=STEM + '_Presentation.pptx')
+args = parser.parse_args()
 out=ROOT/args.directory
 f=pd.read_csv(ROOT/'artifacts/macrosignal-202611-v1/scored_forecasts.csv');f=f[f.split.eq('test')]
 assert len(f)==34476 and f.origin.nunique()==221
@@ -190,7 +200,7 @@ def check_report():
     import pymupdf
     from report_diagnostics import diagnostics
 
-    with zipfile.ZipFile(out / 'MacroSignal_Report.docx') as word:
+    with zipfile.ZipFile(out / REPORT_DOCX) as word:
         root = E.fromstring(word.read('word/document.xml'))
         destinations = links(word, 'word/_rels/document.xml.rels')
         assert len([n for n in word.namelist() if n.startswith('word/media/')]) == 12
@@ -207,9 +217,11 @@ def check_report():
             parts[-1].append(xml_text(block, WORD+'t'))
         elif block.tag == WORD+'tbl':
             parts[-1].extend(xml_text(p, WORD+'t') for p in block.iter(WORD+'p'))
-    with pymupdf.open(out / 'MacroSignal_Report.pdf') as doc:
+    with pymupdf.open(out / REPORT_PDF) as doc:
         assert 5 <= len(doc) <= 20 and len(doc) == len(parts) == 18
-        assert SITE in destinations and destinations == pdf_links(doc)
+        assert destinations == pdf_links(doc)
+        assert {SITE, VIDEO, CODE} <= pdf_links([doc[0]])
+        contains(doc[0].get_text(), VIDEO, '9:57')
         for i, (paragraphs, page) in enumerate(zip(parts, doc), 1):
             body = ''.join(b[4] for b in page.get_text('blocks') if b[1] < 788)
             for paragraph in paragraphs:
@@ -229,9 +241,77 @@ def check_report():
                    academic_checks='Word text and table cells matched PDF by page, quantitative tables checked against ledger')
 
 
-def seconds(value):
-    minutes, sec = map(int, value.split(':'))
-    return minutes * 60 + sec
+def check_charts(deck):
+    """Match the final deck's native chart series to the same inputs used in the report."""
+    def series(index):
+        chart = E.fromstring(deck.read(f'ppt/charts/chart{index}.xml'))
+        return chart.findall('.//{*}ser')
+
+    def points(item, axis):
+        pts = item.findall(f'{{*}}{axis}//{{*}}pt')
+        return [pt.findtext('{*}v') for pt in sorted(pts, key=lambda pt: int(pt.get('idx')))]
+
+    def check_line(index, dates, values):
+        line, = series(index)
+        assert points(line, 'cat') == list(dates), index
+        np.testing.assert_allclose(np.array(points(line, 'val'), dtype=float), values,
+                                   rtol=1e-10, atol=1e-12, err_msg=f'Chart {index}')
+
+    data = pd.read_csv(ROOT / 'data/raw/fred_md_2026-11.csv', skiprows=[1], index_col=0)
+    data.index = pd.to_datetime(data.index, format='%m/%d/%Y').strftime('%Y-%m')
+    for index, target in enumerate(['INDPRO', 'CPIAUCSL', 'UNRATE'], 1):
+        observed = data[target].dropna()
+        check_line(index, observed.index, observed / 100 if target == 'UNRATE' else observed)
+    ordered = labor.sort_values('origin')
+    check_line(4, ordered.origin, (ordered.actual - ordered.yhat).abs())
+
+    # Each dot chart has 96 comparisons. Some charts have only one series.
+    for index, highlighted in enumerate([len(tasks), counts['rmse']['ar'], counts['rmse']['both'], 0], 5):
+        dots = set()
+        matches = 0
+        for item in series(index):
+            x, y = points(item, 'xVal'), points(item, 'yVal')
+            assert len(x) == len(y)
+            dots.update(zip(map(int, x), map(int, y)))
+            if item.findtext('{*}tx/{*}v') != 'Other comparisons':
+                matches += len(x)
+        assert len(dots) == len(tasks) and matches == highlighted, index
+
+
+def check_slide(i, text):
+    if i == 1:
+        contains(text, 'Harel Gabai', 'CSCI E-116', 'Mapping Predictive Information Across the Economy')
+    elif i == 2:
+        contains(text, '8 ECONOMIC DOMAINS', '3 FORECAST TARGETS', 'Stock market')
+    elif i == 3:
+        contains(text, '126', '814 months', '1959–2026', '12 forecasting tasks')
+    elif i == 4:
+        contains(text, '126 series', '125 series', '124 predictors', 'Direct OLS')
+    elif i == 5:
+        contains(text, 'PRINCIPAL COMPONENT ANALYSIS', 'DIRECT REGRESSION', '13 MODEL SPECIFICATIONS')
+    elif i == 6:
+        contains(text, '221 dates', '34,476 forecasts', 'Apr 2019', 'Apr 2020', 'Apr 2021', 's + h ≤ t')
+    elif i == 7:
+        labels = ['Output and income', 'Labor market', 'Housing', 'Orders', 'Money and credit',
+                  'Rates and FX', 'Prices', 'Stock market']
+        for label, model in zip(labels, domain_ids):
+            cells = [f'{skill(t, h, model, bench="both"):+.2f}'
+                     for t in ['CPIAUCSL', 'INDPRO', 'UNRATE'] for h in [1, 3, 6, 12]]
+            contains(text, label + ''.join(cells))
+    elif i == 8:
+        contains(text, 'April 2020', '12-MONTH UNEMPLOYMENT FORECASTS')
+        for metric in ['mae', 'rmse']:
+            gain = skill(*task, metric, 'zero')
+            direction = 'lower' if gain > 0 else 'higher'
+            contains(text, f'{abs(gain):.2f}% {direction}',
+                     f'{loss(*task, metric):.3f} vs. {loss("UNRATE", 12, "zero", metric):.3f} pp')
+    elif i == 9:
+        contains(text, 'Research discoveries', 'Signal network', 'Predictive atlas',
+                 'Forecast lab', 'Factor inspector', 'Historical replay', 'Open MacroSignal')
+    elif i == 10:
+        contains(text, f'{len(tasks)} Comparisons tested', f'{counts["rmse"]["ar"]} Beat AR',
+                 f'{counts["rmse"]["both"]} Beat both benchmarks over the full test period',
+                 '0 Beat both benchmarks in all four periods')
 
 
 def check_presentation():
@@ -240,73 +320,35 @@ def check_presentation():
 
     notes = (out / 'presentation_script.md').read_text(encoding='utf-8-sig')
     guide = (out / 'demo_instructions.md').read_text(encoding='utf-8')
-    bodies = re.split(r'^### Slide \d+ .*?\n', notes, flags=re.M)[1:]
-    timing = re.findall(r'^\| (\d+)\. (.*?) \| ([\d:]+)–([\d:]+) \| ([\d:]+) \|', notes, re.M)
-    assert len(bodies) == len(timing) == 9
-    total = 0
-    with zipfile.ZipFile(out / args.deck) as deck, pymupdf.open(out / 'MacroSignal_Slides.pdf') as pdf:
-        assert len(pdf) == len([p for p in deck.namelist() if re.fullmatch(r'ppt/slides/slide\d+\.xml',p)]) == 9
-        assert len(pdf) <= 10
-        assert len(E.fromstring(deck.read('ppt/presentation.xml')).find('{*}sldIdLst')) == 9
-        assert SITE in links(deck, 'ppt/slides/_rels/slide8.xml.rels') and SITE in pdf_links(pdf)
-        def paragraphs(name):
-            xml = E.fromstring(deck.read(name))
-            return '\n'.join(xml_text(p, '{http://schemas.openxmlformats.org/drawingml/2006/main}t')
-                             for p in xml.findall('.//{*}p'))
-
-        for i, (index, title, start, end, duration) in enumerate(timing, 1):
-            assert int(index) == i and seconds(start) == total
-            total += seconds(duration)
-            assert seconds(end) == total
-            embedded = paragraphs(f'ppt/notesSlides/notesSlide{i}.xml')
-            contains(embedded, title, f'{seconds(duration)}s', '[Sources]')
-            body = bodies[i-1].split('## Recording')[0].split('**Actions during demo**')
-            contains(embedded, body[0].strip())
-            if i == 8:
-                assert seconds(duration) == 140 and len(body) == 2
-                contains(embedded, body[1].strip())
-            slide = paragraphs(f'ppt/slides/slide{i}.xml')
-            printed = pdf[i-1].get_text()
-            for representation in [slide, printed]:
-                contains(representation, title)
-                if i < 9:
-                    assert '58.87%' not in representation
-                check_slide(i, representation)
-    assert total == 540 and 600 - total == 60
+    headings = re.findall(r'^### Slide (\d+)\. (.+)$', notes, re.M)
+    assert len(headings) == 10
+    with zipfile.ZipFile(out / args.deck) as deck, pymupdf.open(out / SLIDES_PDF) as pdf:
+        pres = E.fromstring(deck.read('ppt/presentation.xml'))
+        rels = E.fromstring(deck.read('ppt/_rels/presentation.xml.rels'))
+        paths = {r.get('Id'): r.get('Target') for r in rels}
+        ids = pres.find('{*}sldIdLst')
+        assert len(pdf) == len(ids) == len(headings)
+        assert len([p for p in deck.namelist() if re.fullmatch(r'ppt/slides/slide\d+\.xml', p)]) == 10
+        assert SITE in links(deck, 'ppt/slides/_rels/slide9.xml.rels')
+        assert SITE in pdf_links([pdf[8]])
+        check_charts(deck)
+        for i, (ref, page, (number, title)) in enumerate(zip(ids, pdf, headings), 1):
+            assert int(number) == i and paths[ref.get('{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id')] == f'slides/slide{i}.xml'
+            xml = E.fromstring(deck.read(f'ppt/slides/slide{i}.xml'))
+            assert xml.get('show') not in ('0', 'false')
+            paragraphs = [xml_text(p, '{http://schemas.openxmlformats.org/drawingml/2006/main}t')
+                          for p in xml.findall('.//{*}p')]
+            printed = page.get_text()
+            contains(printed, *paragraphs)
+            for text in ('\n'.join(paragraphs), printed):
+                contains(text, title)
+                check_slide(i, text)
     for document in [guide, notes]:
-        contains(document, SITE, '2:20', '5:50', '8:10', '2020-04', '58.87%', '15.59%', '60.45%', 'slide 9')
-    contains(guide, '24 origins', 'Global', '12 months', '40.01%', '6.20%', 'Labor market')
+        contains(document, SITE, VIDEO, '58.87%', '15.59%', '60.45%')
+    contains(guide, '24 origins', 'Global', '12 months', '40.01%', '6.20%', 'Labor market', '2020-04')
     assert (out / 'demo_fallback.html').read_text(encoding='utf8') == render()
-    receipt.update(slides=9, matched_notes=9, planned_seconds=total, planned_demo_seconds=140,
-                   graphics='Image content and graphical equations require separate visual inspection.')
-
-
-def check_slide(i, text):
-    if i == 1:
-        contains(text, 'Harel Gabai', f'{episode.y_origin:.1f}%', f'{episode.implied_endpoint:.1f}%')
-    if i == 2:
-        contains(text, '126', '814 months', '96 comparisons')
-    if i == 3:
-        contains(text, '126 → 125 → 124', '13 specifications', 'Direct OLS')
-    if i == 4:
-        contains(text, '221', '34,476', 'Apr 2019', 'Apr 2021')
-    if i == 5:
-        contains(text, *(f'{counts["rmse"][key]}/96' for key in ['ar','zero','both']), 'CPI')
-    if i == 6:
-        contains(text, '5 of 12 tasks')
-        for metric in ['mae', 'rmse']:
-            contains(text, f'{skill(*task,metric,"zero"):+.2f}%',
-                     f'{loss(*task,metric):.3f} vs {loss("UNRATE",12,"zero",metric):.3f}')
-    if i == 7:
-        contains(text, f'{switches}/96')
-        for h in [1, 3, 6, 12]:
-            contains(text, f'{skill("CPIAUCSL",h,"domain_8"):+.2f}')
-        for key in list(periods)[1:]:
-            contains(text, f'{skill("UNRATE",12,"global3",period=key):+.2f}')
-    if i == 8:
-        contains(text,'Historical replay'.upper(),'Predictive atlas'.upper(),'Global3','2020–2021')
-    if i == 9:
-        contains(text, f'{episode.implied_endpoint:.1f}%', f'{episode.y_origin+episode.actual:.1f}%', f'{share:.2f}%')
+    receipt.update(slides=10, matched_guide_headings=10, native_charts=8, rmse_cells=len(tasks),
+                   recording_url=VIDEO, graphics='Graphical layout requires separate visual inspection.')
 
 
 annual = f.query("target == 'UNRATE' and horizon == 12")
@@ -322,7 +364,7 @@ if args.stage in ('report', 'all'):
 if args.stage in ('presentation', 'all'):
     check_presentation()
 receipt['artifact_sha256'] = {name: hashlib.sha256((out/name).read_bytes()).hexdigest()
-                              for name in (args.deck, 'MacroSignal_Slides.pdf', 'MacroSignal_Report.pdf',
-                                           'MacroSignal_Report.docx', 'presentation_script.md',
+                              for name in (args.deck, SLIDES_PDF, REPORT_PDF, REPORT_DOCX,
+                                           'presentation_script.md',
                                            'demo_instructions.md', 'demo_fallback.html') if (out/name).exists()}
 print(json.dumps(receipt, indent=2))

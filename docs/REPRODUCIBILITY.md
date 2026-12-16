@@ -55,7 +55,7 @@ Vite copies the public files into `frontend/dist/data/`. The full tests include 
 
 Expected evidence includes 221 common test origins, 34,476 scored forecasts, 156 unscored projections, 4,680 benchmark comparisons and 29,016 rolling rows. Web records use finite serialization precision. The bundle tests compare forecasts and metrics at absolute tolerance 1e−9 and relative tolerance 1e−10. Individual projection checks use 1e−10 and 1e−12 respectively.
 
-The delivery validator recomputes scientific exhibit values and checks Word table cells and paragraphs against the 18-page PDF, nine slides and PDF pages, notes and timing, application URLs and offline demonstration. Graphical equations and charts also require visual inspection. Use `--stage frontend` to restrict this command to the numerical web checks.
+The delivery validator compares Word paragraphs and table cells with the 18-page report PDF and checks the recording and project links. It compares the ten PowerPoint slides with their PDF pages and the slide guide, verifies the chart data and 96 RMSE comparisons against the saved observations and forecasts, and checks the offline demonstration. Graphical equations and charts also require visual inspection. Use `--stage frontend` to restrict this command to the numerical web checks.
 
 ## 5. Browser tests and local exploration
 
